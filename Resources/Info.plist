@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>Tack</string>
+    <key>CFBundleIdentifier</key><string>com.woodui.tack</string>
+    <key>CFBundleName</key><string>Tack</string>
+    <key>CFBundleDisplayName</key><string>Tack</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>__VERSION__</string>
+    <key>CFBundleVersion</key><string>__VERSION__</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>en</string>
+        <string>zh-Hans</string>
+    </array>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSArchitecturePriority</key><array><string>arm64</string></array>
+    <key>LSRequiresNativeExecution</key><true/>
+    <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+    <key>MDItemKeywords</key><string>Tack, 塔克目标, OKR, 目标管理, 复盘, 周报, 关键结果, Objective, Key Result</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSHumanReadableCopyright</key><string>© 2026 塔克目标 · Tack (MIT License)</string>
+    <key>SUFeedURL</key><string>__FEED_URL__</string>
+    <key>SUPublicEDKey</key><string>__UPDATE_PUBLIC_KEY__</string>
+    <key>SUEnableAutomaticChecks</key><true/>
+</dict>
+</plist>
